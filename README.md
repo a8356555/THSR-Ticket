@@ -4,6 +4,37 @@
 
 台灣高鐵自動訂票機器人。提供指定日期與候選班次，系統依優先順序自動訂票，每日重試直到訂到為止。
 
+## 🚀 用 Claude Code 一鍵設定（推薦）
+
+這個 repo 提供 `book-thsr` skill。直接在 Claude Code 裡：
+
+```
+/book-thsr 幫我訂 6/5 台北到台中 2 位成人，車次 149 跟 1245
+```
+
+或讓 skill 幫你找：
+
+```
+/book-thsr 幫我訂下禮拜五傍晚 5 點半左右 台北到台中 2 位成人最快的兩班
+```
+
+Skill 會自動：
+1.（必要時）呼叫 `thsr_ticket.search_cli` 查時刻表並讓你挑班次
+2. 改 `config.yaml`
+3. 跑 pre-flight 檢查（running instance / config schema / `.env` / 過期狀態）
+4. 印出啟動 `hourly_booking.py` 的指令
+
+Skill 定義在 `.claude/skills/book-thsr/SKILL.md`。
+
+## 查時刻表（不會訂票）
+
+```bash
+uv run python -m thsr_ticket.search_cli \
+    --from Taipei --to Taichung --date 2026-06-05 --time 17:30 --adult 2
+```
+
+走的就是訂票流程的第一步（`SearchTrainFlow`），只查、不確認、不會產生任何訂位。`--time` 接受 `HH:MM` (24h) 或 THSR 原生時段碼（如 `530P`）。
+
 ## 功能
 
 - 依優先順序嘗試多個候選班次，訂到第一個有位的班次

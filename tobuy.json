@@ -1,19 +1,13 @@
 [
     {
-        "id": "May Trip_2026-05-08",
+        "id": "0814 Taipei to Taichung_2026-08-14",
         "config": {
-            "name": "May Trip",
+            "name": "0814 Taipei to Taichung",
             "start_station": "Taipei",
             "dest_station": "Taichung",
             "candidates": [
-                "149",
                 "1245",
-                "3545",
-                "669",
-                "1547",
-                "849",
-                "673",
-                "153"
+                "149"
             ],
             "ticket_amount": {
                 "adult": 1,
@@ -25,9 +19,9 @@
             "car_class": "standard",
             "trip_type": "one-way",
             "seat_preference": "none",
-            "outbound_date": "2026-05-08"
+            "outbound_date": "2026-08-14"
         },
-        "date": "2026-05-08",
-        "created_at": "2026-04-16T01:07:56.144455"
+        "date": "2026-08-14",
+        "created_at": "2026-07-23T00:38:15.056020"
     }
 ]

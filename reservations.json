@@ -1,1 +1,33 @@
-[]
+[
+    {
+        "pnr": "07365563",
+        "payment_deadline": "07/30",
+        "request": {
+            "id": "0817 Taichung to Taipei_2026-08-17",
+            "config": {
+                "name": "0817 Taichung to Taipei",
+                "start_station": "Taichung",
+                "dest_station": "Taipei",
+                "candidates": [
+                    "300"
+                ],
+                "ticket_amount": {
+                    "adult": 1,
+                    "child": 0,
+                    "disabled": 0,
+                    "elder": 0,
+                    "college": 0
+                },
+                "car_class": "standard",
+                "trip_type": "one-way",
+                "seat_preference": "none",
+                "outbound_date": "2026-08-17"
+            },
+            "date": "2026-08-17",
+            "created_at": "2026-07-23T00:38:15.056078"
+        },
+        "train_id": "300",
+        "seat_str": "2車4A",
+        "created_at": "2026-07-28T08:38:26.403780"
+    }
+]

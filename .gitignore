@@ -14,3 +14,4 @@ dist/
 test.py
 *.code-workspace
 deb*
+*.log

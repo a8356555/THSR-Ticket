@@ -15,3 +15,4 @@ test.py
 *.code-workspace
 deb*
 *.log
+.DS_Store

@@ -16,3 +16,7 @@ test.py
 deb*
 *.log
 .DS_Store
+
+# personal booking state
+tobuy.json
+reservations.json
